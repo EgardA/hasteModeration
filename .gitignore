@@ -7,7 +7,7 @@ __pycache__/
 *.py[cod]
 .venv/
 
-# Build output (the Discloud zip contains secrets)
+# Build output
 dist/
 
 # IDE

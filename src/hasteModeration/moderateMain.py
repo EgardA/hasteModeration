@@ -7,7 +7,8 @@ from dotenv import load_dotenv
 from langchain_core.runnables import RunnableLambda
 from openrouter import OpenRouter
 
-# Look for .env next to this script first (Discloud), then in the project root (local dev).
+# Look for .env next to this script, then in the project root (local dev). On Fly.io the
+# variables come from `fly secrets` instead, and a missing .env is simply skipped.
 # load_dotenv never overrides variables that are already set.
 script_dir = Path(__file__).resolve().parent
 for env_dir in (script_dir, *script_dir.parents[:2]):
