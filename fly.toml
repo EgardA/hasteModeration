@@ -1,6 +1,6 @@
 # Discord bot: a background worker with no HTTP service, so there is no [http_service] section.
 app = "hastemoderation"
-primary_region = "iad"
+primary_region = "arn"
 
 [build]
   dockerfile = "Dockerfile"
