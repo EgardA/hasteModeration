@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Build output (the Discloud zip contains secrets)
+dist/
+
+# IDE
+.idea/
+.vscode/
