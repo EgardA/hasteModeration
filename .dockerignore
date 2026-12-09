@@ -1,0 +1,7 @@
+.env
+.env.*
+.venv/
+.git/
+.idea/
+dist/
+**/__pycache__/

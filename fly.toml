@@ -1,0 +1,11 @@
+# Discord bot: a background worker with no HTTP service, so there is no [http_service] section.
+app = "hastemoderation"
+primary_region = "iad"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[[vm]]
+  memory = "512mb"
+  cpu_kind = "shared"
+  cpus = 1
